@@ -37,3 +37,8 @@ infra *msg:
 [group('Git')]
 refactor *msg:
     just commit refactor {{ msg }}
+
+[group('Git')]
+wip *msg:
+    git add .
+    git commit -m "wip: {{ msg }}"
